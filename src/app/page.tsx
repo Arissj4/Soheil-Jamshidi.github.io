@@ -1,5 +1,6 @@
 import CostumeButton from "./components/CostumeButton";
 import Header from "./components/Header";
+import SimpleCard from "./components/SimpleCard";
 import { ButtonType } from "./types/Button";
 import { User } from "./types/User";
 
@@ -27,7 +28,7 @@ export default function Home() {
   };
 
   return (
-    <div className="flex flex-col flex-1 items-center px-10 bg-zinc-50 font-sans dark:bg-black">
+    <div className="flex flex-col flex-1 items-center px-10 pb-12 bg-zinc-50 font-sans dark:bg-black">
       <main className="max-w-280 w-full flex flex-col mx-auto gap-24">
         <Header user={user} />
 
@@ -51,6 +52,12 @@ export default function Home() {
             <CostumeButton button={projectButton} />
             <CostumeButton button={donwloadCVButton} />
           </div>
+        </section>
+
+        <section className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-5">
+          <SimpleCard header="90+" text="UI components built" />
+          <SimpleCard header="180+" text="APIs integrated" />
+          {/* <SimpleCard header="5+" text="UI components built" />  */}
         </section>
       </main>
     </div>
