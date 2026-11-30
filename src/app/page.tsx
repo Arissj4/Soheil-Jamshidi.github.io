@@ -59,6 +59,12 @@ export default function Home() {
           <SimpleCard header="180+" text="APIs integrated" />
           {/* <SimpleCard header="5+" text="UI components built" />  */}
         </section>
+
+        <section className="flex flex-col gap-8">
+          <h2 className="font-heading font-bold text-[40px] m-0">
+            Projects
+          </h2>
+        </section>
       </main>
     </div>
   );
