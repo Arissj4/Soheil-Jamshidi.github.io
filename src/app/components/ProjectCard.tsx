@@ -7,7 +7,7 @@ export default function PorojectCard({project}: {project: Project}) {
     <>
       <article className="w-87.5 h-100 border border-[#232a31]">
         <div className="flex items-center justify-center h-45 bg-[#1b2128] text-[#a1aab3] text-[13px] tracking-[2px]">
-          {project.image ? <Image alt="SCREENSHOT" src={`/${project.image}.png`} width={350} height={180} loading="lazy" className="h-full"/> : "[SCREENSHOT]"}
+          {project.image ? <Image alt="SCREENSHOT" src={`/${project.image}.png`} width={350} height={180} loading="eager" className="h-full"/> : "[SCREENSHOT]"}
         </div>
 
         <div className="flex flex-col gap-3 p-6">
