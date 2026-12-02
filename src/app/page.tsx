@@ -83,6 +83,15 @@ export default function Home() {
             <PorojectCard project={proj1}/>
           </div>
         </section>
+
+        <section className="flex flex-col gap-8">
+          <h2 className="m-0 font-heading font-bold text-[40px]">
+            Experience
+          </h2>
+          <div className="flex flex-col gap-10 border-l-2 pl-8 boder-[#7cf5c8]">
+            
+          </div>
+        </section>
       </main>
     </div>
   );
