@@ -17,17 +17,18 @@ export default function Home() {
   };
 
   const proj1 = {
-  image: "wpg",
-  title: "Workout Plan Generator",
-  description: "Generates a weekly workout plan from your goal, level and equipment using an LLM, with PDF export.",
-  stacks: ["Next.js", "TypeScript", "Groq"],
-  links: [
-    {
-      name: "Live",
-      link: "https://wpgai.vercel.app/"
-    }
-  ]
-}
+    image: "wpg",
+    title: "Workout Plan Generator",
+    description:
+      "Generates a weekly workout plan from your goal, level and equipment using an LLM, with PDF export.",
+    stacks: ["Next.js", "TypeScript", "Groq"],
+    links: [
+      {
+        name: "Live",
+        link: "https://wpgai.vercel.app/",
+      },
+    ],
+  };
 
   const projectButton: ButtonType = {
     text: "View projects",
@@ -75,22 +76,16 @@ export default function Home() {
         </section>
 
         <section className="flex flex-col gap-8">
-          <h2 className="font-heading font-bold text-[40px] m-0">
-            Projects
-          </h2>
+          <h2 className="font-heading font-bold text-[40px] m-0">Projects</h2>
 
           <div className="grid grid-cols-3 gap-5">
-            <PorojectCard project={proj1}/>
+            <PorojectCard project={proj1} />
           </div>
         </section>
 
         <section className="flex flex-col gap-8">
-          <h2 className="m-0 font-heading font-bold text-[40px]">
-            Experience
-          </h2>
-          <div className="flex flex-col gap-10 border-l-2 pl-8 boder-[#7cf5c8]">
-            
-          </div>
+          <h2 className="m-0 font-heading font-bold text-[40px]">Experience</h2>
+          <div className="flex flex-col gap-10 border-l-2 pl-8 boder-[#7cf5c8]"></div>
         </section>
       </main>
     </div>
