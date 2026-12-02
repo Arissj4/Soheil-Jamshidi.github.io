@@ -1,5 +1,6 @@
 import CostumeButton from "./components/CostumeButton";
 import Header from "./components/Header";
+import PorojectCard from "./components/ProjectCard";
 import SimpleCard from "./components/SimpleCard";
 import { ButtonType } from "./types/Button";
 import { User } from "./types/User";
@@ -14,6 +15,19 @@ export default function Home() {
     desirre:
       "Open to Front-End and Junior Full-Stack roles. I turn ideas into working products, from the interface to the API behind it.v",
   };
+
+  const proj1 = {
+  image: "wpg",
+  title: "Workout Plan Generator",
+  description: "Generates a weekly workout plan from your goal, level and equipment using an LLM, with PDF export.",
+  stacks: ["Next.js", "TypeScript", "Groq"],
+  links: [
+    {
+      name: "Live",
+      link: "https://wpgai.vercel.app/"
+    }
+  ]
+}
 
   const projectButton: ButtonType = {
     text: "View projects",
@@ -64,6 +78,10 @@ export default function Home() {
           <h2 className="font-heading font-bold text-[40px] m-0">
             Projects
           </h2>
+
+          <div className="grid grid-cols-3 gap-5">
+            <PorojectCard project={proj1}/>
+          </div>
         </section>
       </main>
     </div>
