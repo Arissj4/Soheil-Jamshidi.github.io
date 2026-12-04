@@ -1,8 +1,11 @@
 import CostumeButton from "./components/CostumeButton";
+import ExperienceComponent from "./components/ExperienceComponent";
 import Header from "./components/Header";
 import PorojectCard from "./components/ProjectCard";
 import SimpleCard from "./components/SimpleCard";
 import { ButtonType } from "./types/Button";
+import { Experience } from "./types/Experience";
+import { Project } from "./types/Project";
 import { User } from "./types/User";
 
 export default function Home() {
@@ -16,7 +19,7 @@ export default function Home() {
       "Open to Front-End and Junior Full-Stack roles. I turn ideas into working products, from the interface to the API behind it.v",
   };
 
-  const proj1 = {
+  const proj1: Project = {
     image: "wpg",
     title: "Workout Plan Generator",
     description:
@@ -27,6 +30,18 @@ export default function Home() {
         name: "Live",
         link: "https://wpgai.vercel.app/",
       },
+    ],
+  };
+
+  const exp: Experience = {
+    role: "Front-End Developer",
+    company: "BlueBeeTech s.r.l.",
+    startDate: "Sep 2024",
+    endDate: "Mar 2026",
+    bulletPoints: [
+      "Built and maintained a web application with 90+ UI components in Vue3, JavaScript, CSS3/SCSS, and Element Plus while partnering with UI/UX designers and backend developers.",
+      "Integrated 180+ RESTful APIs and 5+ WebSocket features to support real-time communication in a Docker-based workflow.",
+      "Led frontend feature delivery on a 7-person Agile team over 1.5 years, contributing to sprint planning, code reviews, and ongoing UI/UX improvements.",
     ],
   };
 
@@ -85,7 +100,9 @@ export default function Home() {
 
         <section className="flex flex-col gap-8">
           <h2 className="m-0 font-heading font-bold text-[40px]">Experience</h2>
-          <div className="flex flex-col gap-10 border-l-2 pl-8 boder-[#7cf5c8]"></div>
+          <div className="flex flex-col gap-10 border-l-2 pl-8 border-[#7cf5c8]">
+            <ExperienceComponent experience={exp} />
+          </div>
         </section>
       </main>
     </div>
