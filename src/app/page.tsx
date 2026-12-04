@@ -3,9 +3,11 @@ import ExperienceComponent from "./components/ExperienceComponent";
 import Header from "./components/Header";
 import PorojectCard from "./components/ProjectCard";
 import SimpleCard from "./components/SimpleCard";
+import StackComponent from "./components/StackComponent";
 import { ButtonType } from "./types/Button";
 import { Experience } from "./types/Experience";
 import { Project } from "./types/Project";
+import { Stack } from "./types/Stack";
 import { User } from "./types/User";
 
 export default function Home() {
@@ -42,6 +44,19 @@ export default function Home() {
       "Built and maintained a web application with 90+ UI components in Vue3, JavaScript, CSS3/SCSS, and Element Plus while partnering with UI/UX designers and backend developers.",
       "Integrated 180+ RESTful APIs and 5+ WebSocket features to support real-time communication in a Docker-based workflow.",
       "Led frontend feature delivery on a 7-person Agile team over 1.5 years, contributing to sprint planning, code reviews, and ongoing UI/UX improvements.",
+    ],
+  };
+
+  const stackFE: Stack = {
+    stackName: "Frontend",
+    stacks: [
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "Vue.js",
+      "Next.js",
+      "SCSS/SASS",
+      "TailwindCSS",
     ],
   };
 
@@ -102,6 +117,14 @@ export default function Home() {
           <h2 className="m-0 font-heading font-bold text-[40px]">Experience</h2>
           <div className="flex flex-col gap-10 border-l-2 pl-8 border-[#7cf5c8]">
             <ExperienceComponent experience={exp} />
+          </div>
+        </section>
+
+        <section className="flex flex-col gap-8">
+          <h2 className="font-heading font-bold text-[40px] m-0">Stack</h2>
+
+          <div className="grid grid-cols-[repeat(auto-fit, minmax(240px, 1fr))] gap-6">
+            <StackComponent stack={stackFE} />
           </div>
         </section>
       </main>
