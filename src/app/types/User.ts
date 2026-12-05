@@ -6,5 +6,5 @@ export type User = {
   introduction: string;
   desirre: string;
   role: string;
-  links?: {link:string, name:string}[];
+  links?: { link: string; name: string }[];
 };
