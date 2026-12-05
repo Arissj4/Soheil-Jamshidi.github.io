@@ -19,6 +19,14 @@ export default function Home() {
     introduction: "I build fast, accessible interfaces with React and Next.js.",
     desirre:
       "Open to Front-End and Junior Full-Stack roles. I turn ideas into working products, from the interface to the API behind it.v",
+    role: "Looking for a Front-End or Junior Full-Stack developer in Italy?",
+    links: [
+      { link: "https://github.com/Arissj4", name: "GitHub" },
+      {
+        link: "https://www.linkedin.com/in/soheil--jamshidi/",
+        name: "LinkedIn",
+      },
+    ],
   };
 
   const proj1: Project = {
@@ -125,6 +133,31 @@ export default function Home() {
 
           <div className="grid grid-cols-[repeat(auto-fit, minmax(240px, 1fr))] gap-6">
             <StackComponent stack={stackFE} />
+          </div>
+        </section>
+
+        <section className="flex flex-col gap-5 border-t border-[#232a31] pt-14">
+          <h2 className="font-heading font-bold text-[56px] m-0">
+            Let&apos;s talk.
+          </h2>
+          <p className="m-0 text-[#a1aab3] text-[18px]">{user.role}</p>
+          <a
+            className="text-[22px] text-[#7CF5C8] no-underline"
+            href={`mailto:${user.email}`}
+          >
+            {user.email}
+          </a>
+          <div className="flex gap-6 text-[15px]">
+            {user.links?.map((link) => (
+              <a
+                key={link.name}
+                href={link.link}
+                className="text-[#7CF5C8] no-underline"
+                target="_blank"
+              >
+                {link.name}
+              </a>
+            ))}
           </div>
         </section>
       </main>
