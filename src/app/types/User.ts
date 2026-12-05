@@ -5,4 +5,6 @@ export type User = {
   email: string;
   introduction: string;
   desirre: string;
+  role: string;
+  links?: {link:string, name:string}[];
 };
