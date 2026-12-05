@@ -1,6 +1,7 @@
 import CostumeButton from "./components/CostumeButton";
 import ExperienceComponent from "./components/ExperienceComponent";
 import Header from "./components/Header";
+import ProjectCard from "./components/ProjectCard";
 import PorojectCard from "./components/ProjectCard";
 import SimpleCard from "./components/SimpleCard";
 import StackComponent from "./components/StackComponent";
@@ -29,19 +30,83 @@ export default function Home() {
     ],
   };
 
-  const proj1: Project = {
-    image: "wpg",
-    title: "Workout Plan Generator",
-    description:
-      "Generates a weekly workout plan from your goal, level and equipment using an LLM, with PDF export.",
-    stacks: ["Next.js", "TypeScript", "Groq"],
-    links: [
-      {
-        name: "Live",
-        link: "https://wpgai.vercel.app/",
-      },
-    ],
-  };
+  const projects: Project[] = [
+    {
+      image: "wpg",
+      title: "Workout Plan Generator",
+      description:
+        "Generates a weekly workout plan from your goal, level and equipment using an LLM, with PDF export.",
+      stacks: ["Next.js", "TypeScript", "Groq"],
+      links: [
+        {
+          name: "Live",
+          link: "https://wpgai.vercel.app/",
+        },
+      ],
+    },
+    {
+      image: "Menu&U",
+      title: "Menu&U",
+      description:
+        "A restaurant management CRM with a Vue.js frontend and CSS, SCSS/SASS, Element Plus for styling. Managed landing page with WordPress.",
+      stacks: [
+        "Vue.js",
+        "JavaScript",
+        "CSS",
+        "SCSS/SASS",
+        "Element Plus",
+        "WordPress",
+      ],
+      links: [
+        {
+          name: "Live",
+          link: "https://menuandu.com/",
+        },
+      ],
+    },
+    {
+      image: "rick&morty",
+      title: "Rick and Morty Explorer",
+      description:
+        "Responsive API-based explorer for browsing Rick and Morty characters, episodes, and locations with search, filters, and pagination.",
+      stacks: [
+        "Next.js",
+        "TypeScript",
+        "SCSS/SASS",
+        "TailwindCSS",
+        "Jest",
+        "React Testing Library",
+        "GitHub Actions",
+      ],
+      links: [
+        {
+          name: "GitHub",
+          link: "https://github.com/Arissj4/prontopro-rick-and-morty-case-study",
+        },
+      ],
+    },
+    {
+      image: "Wholist",
+      title: "Wholist",
+      description:
+        "A user-directory app with search functionality, built with a strong focus on testing, async data handling, and CI workflow.",
+      stacks: [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS",
+        "Jest",
+        "React Testing Library",
+        "GitHub Actions",
+        "Vercel",
+      ],
+      links: [
+        {
+          name: "Live",
+          link: "https://wholist.vercel.app/",
+        },
+      ],
+    },
+  ];
 
   const exp: Experience = {
     role: "Front-End Developer",
@@ -116,8 +181,10 @@ export default function Home() {
         <section className="flex flex-col gap-8">
           <h2 className="font-heading font-bold text-[40px] m-0">Projects</h2>
 
-          <div className="grid grid-cols-3 gap-5">
-            <PorojectCard project={proj1} />
+          <div className="flex gap-5 overflow-scroll scrollbar-none">
+            {projects.map((project) => (
+              <ProjectCard project={project} key={project.title} />
+            ))}
           </div>
         </section>
 
