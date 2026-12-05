@@ -2,7 +2,6 @@ import CostumeButton from "./components/CostumeButton";
 import ExperienceComponent from "./components/ExperienceComponent";
 import Header from "./components/Header";
 import ProjectCard from "./components/ProjectCard";
-import PorojectCard from "./components/ProjectCard";
 import SimpleCard from "./components/SimpleCard";
 import StackComponent from "./components/StackComponent";
 import { ButtonType } from "./types/Button";
