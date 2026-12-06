@@ -143,18 +143,64 @@ export default function Home() {
     },
   ];
 
-  const stackFE: Stack = {
-    stackName: "Frontend",
-    stacks: [
-      "JavaScript",
-      "TypeScript",
-      "React.js",
-      "Vue.js",
-      "Next.js",
-      "SCSS/SASS",
-      "TailwindCSS",
-    ],
-  };
+  const stacks: Stack[] = [
+    {
+      stackName: "Frontend",
+      stacks: [
+        "JavaScript",
+        "TypeScript",
+        "React.js",
+        "Vue.js",
+        "Next.js",
+        "SCSS/SASS",
+        "TailwindCSS",
+      ],
+    },
+    {
+      stackName: "Backend & Databases",
+      stacks: [
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "WebSockets",
+        "Python",
+        "PostgreSQL",
+        "SQLite",
+        "Firebase",
+        "Neon",
+      ],
+    },
+    {
+      stackName: "Authentication & Security",
+      stacks: [
+        "OAuth2",
+        "JWT",
+        "Session-Based Authentication",
+        "Role-Based Authorization",
+      ],
+    },
+    {
+      stackName: "DevOps & Deployment",
+      stacks: ["Docker", "Nginx", "Vercel", "CI/CD", "Git", "GitHub"],
+    },
+    {
+      stackName: "AI-Assisted Development",
+      stacks: ["GitHub Copilot", "Claude Code", "OpenAI Codex"],
+    },
+    {
+      stackName: "Testing & Tools",
+      stacks: [
+        "Jest",
+        "Cypress",
+        "ESLint",
+        "Prettier",
+        "Jira",
+        "Figma",
+        "Agile/Scrum",
+        "MVC",
+      ],
+    },
+  ];
 
   const projectButton: ButtonType = {
     text: "View projects",
@@ -227,7 +273,9 @@ export default function Home() {
           <h2 className="font-heading font-bold text-[40px] m-0">Stack</h2>
 
           <div className="grid grid-cols-[repeat(auto-fit, minmax(240px, 1fr))] gap-6">
-            <StackComponent stack={stackFE} />
+            {stacks.map((stack) => (
+              <StackComponent stack={stack} key={stack.stackName} />
+            ))}
           </div>
         </section>
 
