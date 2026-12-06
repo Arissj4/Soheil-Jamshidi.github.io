@@ -107,17 +107,41 @@ export default function Home() {
     },
   ];
 
-  const exp: Experience = {
-    role: "Front-End Developer",
-    company: "BlueBeeTech s.r.l.",
-    startDate: "Sep 2024",
-    endDate: "Mar 2026",
-    bulletPoints: [
-      "Built and maintained a web application with 90+ UI components in Vue3, JavaScript, CSS3/SCSS, and Element Plus while partnering with UI/UX designers and backend developers.",
-      "Integrated 180+ RESTful APIs and 5+ WebSocket features to support real-time communication in a Docker-based workflow.",
-      "Led frontend feature delivery on a 7-person Agile team over 1.5 years, contributing to sprint planning, code reviews, and ongoing UI/UX improvements.",
-    ],
-  };
+  const expriences: Experience[] = [
+    {
+      role: "Front-End Developer",
+      company: "BlueBeeTech s.r.l.",
+      startDate: "Sep 2024",
+      endDate: "Mar 2026",
+      bulletPoints: [
+        "Built and maintained a web application with 90+ UI components in Vue3, JavaScript, CSS3/SCSS, and Element Plus while partnering with UI/UX designers and backend developers.",
+        "Integrated 180+ RESTful APIs and 5+ WebSocket features to support real-time communication in a Docker-based workflow.",
+        "Led frontend feature delivery on a 7-person Agile team over 1.5 years, contributing to sprint planning, code reviews, and ongoing UI/UX improvements.",
+      ],
+    },
+    {
+      role: "Full-Stack Developer ",
+      company: "Politecnico di Torino",
+      startDate: "Oct 2023",
+      endDate: "Feb 2024",
+      bulletPoints: [
+        "Worked with 3 cross-functional team members to build a language-learning web application, with attention to user flow and the learning experience.",
+        "Analyzed 10+ interviews to inform user-centric features for the language-learning web application, improving usability and student engagement.",
+        "Introduced full-stack functionalities using React, Node.js, and SQLite in a collaborative product workflow.",
+      ],
+    },
+    {
+      role: "Front-End Developer",
+      company: "Politecnico di Torino",
+      startDate: "Oct 2023",
+      endDate: "Feb 2024",
+      bulletPoints: [
+        "BDesigned and launched a Thesis Management web application from the ground up using React and TypeScript, delivering 10+ key responsive pages.",
+        "Partnered with backend engineers to establish frontend features with 10+ Kotlin endpoints, supporting a consistent Docker and Git workflow.",
+        "Initiated the end-to-end frontend lifecycle across 8 Agile sprints, managing tasks in YouTrack from initial planning through to final review.",
+      ],
+    },
+  ];
 
   const stackFE: Stack = {
     stackName: "Frontend",
@@ -190,7 +214,12 @@ export default function Home() {
         <section className="flex flex-col gap-8">
           <h2 className="m-0 font-heading font-bold text-[40px]">Experience</h2>
           <div className="flex flex-col gap-10 border-l-2 pl-8 border-[#7cf5c8]">
-            <ExperienceComponent experience={exp} />
+            {expriences.map((experience) => (
+              <ExperienceComponent
+                experience={experience}
+                key={experience.role}
+              />
+            ))}
           </div>
         </section>
 
