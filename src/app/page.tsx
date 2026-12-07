@@ -247,7 +247,7 @@ export default function Home() {
           {/* <SimpleCard header="5+" text="UI components built" />  */}
         </section>
 
-        <section className="flex flex-col gap-8">
+        <section id="projects" className="flex flex-col gap-8">
           <h2 className="font-heading font-bold text-[40px] m-0">Projects</h2>
 
           <div className="flex gap-5 overflow-scroll scrollbar-none">
@@ -257,7 +257,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="flex flex-col gap-8">
+        <section id="experience" className="flex flex-col gap-8">
           <h2 className="m-0 font-heading font-bold text-[40px]">Experience</h2>
           <div className="flex flex-col gap-10 border-l-2 pl-8 border-[#7cf5c8]">
             {expriences.map((experience) => (
@@ -269,17 +269,20 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="flex flex-col gap-8">
+        <section id="stack" className="flex flex-col gap-8">
           <h2 className="font-heading font-bold text-[40px] m-0">Stack</h2>
 
-          <div className="grid grid-cols-[repeat(auto-fit, minmax(240px, 1fr))] gap-6">
+          <div className="grid grid-cols-[repeat(auto-fit,minmax(500px,1fr))] gap-6">
             {stacks.map((stack) => (
               <StackComponent stack={stack} key={stack.stackName} />
             ))}
           </div>
         </section>
 
-        <section className="flex flex-col gap-5 border-t border-[#232a31] pt-14">
+        <section
+          id="contact"
+          className="flex flex-col gap-5 border-t border-[#232a31] pt-14"
+        >
           <h2 className="font-heading font-bold text-[56px] m-0">
             Let&apos;s talk.
           </h2>
