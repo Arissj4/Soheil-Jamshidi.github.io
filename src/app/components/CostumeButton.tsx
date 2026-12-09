@@ -10,6 +10,7 @@ export default function CostumeButton({ button }: { button: ButtonType }) {
           color: button?.text_color ?? "inherit",
           border: button?.border ?? "none",
         }}
+        onClick={button.action}
       >
         {button.text}
       </a>
