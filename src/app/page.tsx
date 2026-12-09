@@ -206,12 +206,14 @@ export default function Home() {
     text: "View projects",
     text_color: "#0b0d10",
     bg_color: "#7cf5c8",
+    action: () => {},
   };
 
   const donwloadCVButton: ButtonType = {
-    text: "View projects",
+    text: "Downlaod CV",
     text_color: "#e9ecef",
     border: "1px solid #3a444d",
+    action: () => {},
   };
 
   return (
