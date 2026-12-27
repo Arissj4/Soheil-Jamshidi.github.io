@@ -1,10 +1,10 @@
-import CostumeButton from "./components/CostumeButton";
+import { DownloadCVButton } from "./components/DownloadCVButton";
 import ExperienceComponent from "./components/ExperienceComponent";
 import Header from "./components/Header";
 import ProjectCard from "./components/ProjectCard";
+import { ProjectButton } from "./components/ProjectsButton";
 import SimpleCard from "./components/SimpleCard";
 import StackComponent from "./components/StackComponent";
-import { ButtonType } from "./types/Button";
 import { Experience } from "./types/Experience";
 import { Project } from "./types/Project";
 import { Stack } from "./types/Stack";
@@ -202,20 +202,6 @@ export default function Home() {
     },
   ];
 
-  const projectButton: ButtonType = {
-    text: "View projects",
-    text_color: "#0b0d10",
-    bg_color: "#7cf5c8",
-    action: () => {},
-  };
-
-  const donwloadCVButton: ButtonType = {
-    text: "Downlaod CV",
-    text_color: "#e9ecef",
-    border: "1px solid #3a444d",
-    action: () => {},
-  };
-
   return (
     <div className="flex flex-col flex-1 items-center px-10 pb-12 bg-zinc-50 font-sans dark:bg-black">
       <main className="max-w-280 w-full flex flex-col mx-auto gap-24">
@@ -238,8 +224,8 @@ export default function Home() {
           </p>
 
           <div className="flex flex-wrap gap-4">
-            <CostumeButton button={projectButton} />
-            <CostumeButton button={donwloadCVButton} />
+            <ProjectButton />
+            <DownloadCVButton />
           </div>
         </section>
 
