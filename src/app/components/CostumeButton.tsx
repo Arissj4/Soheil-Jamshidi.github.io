@@ -1,19 +1,25 @@
 import { ButtonType } from "../types/Button";
 
-export default function CostumeButton({ button }: { button: ButtonType }) {
+export default function CostumeButton({
+  button,
+  action,
+}: {
+  button: ButtonType;
+  action: () => void;
+}) {
   return (
     <>
-      <a
-        className={`px-7 py-3.5 font-medium text-[15px] inline-block`}
+      <button
+        className={`px-7 py-3.5 font-medium text-[15px] inline-block hover:cursor-pointer`}
         style={{
           background: button?.bg_color ?? "transparent",
           color: button?.text_color ?? "inherit",
           border: button?.border ?? "none",
         }}
-        onClick={button.action}
+        onClick={action}
       >
         {button.text}
-      </a>
+      </button>
     </>
   );
 }
