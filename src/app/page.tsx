@@ -230,8 +230,8 @@ export default function Home() {
         </section>
 
         <section className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-5">
-          <SimpleCard header="90+" text="UI components built" />
-          <SimpleCard header="180+" text="APIs integrated" />
+          <SimpleCard header={90} suffix="+" text="UI components built" />
+          <SimpleCard header={180} suffix="+" text="APIs integrated" />
           {/* <SimpleCard header="5+" text="UI components built" />  */}
         </section>
 
