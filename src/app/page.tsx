@@ -5,6 +5,7 @@ import ProjectCard from "./components/ProjectCard";
 import { ProjectButton } from "./components/ProjectsButton";
 import SimpleCard from "./components/SimpleCard";
 import StackComponent from "./components/StackComponent";
+import { StaggerReveal } from "./components/StaggerReveal";
 import { Experience } from "./types/Experience";
 import { Project } from "./types/Project";
 import { Stack } from "./types/Stack";
@@ -232,17 +233,22 @@ export default function Home() {
         <section className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-5">
           <SimpleCard header={90} suffix="+" text="UI components built" />
           <SimpleCard header={180} suffix="+" text="APIs integrated" />
-          {/* <SimpleCard header="5+" text="UI components built" />  */}
+          <SimpleCard header={5} suffix="+" text="WebSocket-based real-time features" /> 
         </section>
 
         <section id="projects" className="flex flex-col gap-8">
           <h2 className="font-heading font-bold text-[40px] m-0">Projects</h2>
 
-          <div className="flex gap-5 overflow-scroll scrollbar-none">
+          <StaggerReveal classname="flex gap-5 overflow-scroll scrollbar-none">
             {projects.map((project) => (
               <ProjectCard project={project} key={project.title} />
             ))}
-          </div>
+          </StaggerReveal>
+          {/* <div className="flex gap-5 overflow-scroll scrollbar-none">
+            {projects.map((project) => (
+              <ProjectCard project={project} key={project.title} />
+            ))}
+          </div> */}
         </section>
 
         <section id="experience" className="flex flex-col gap-8">
