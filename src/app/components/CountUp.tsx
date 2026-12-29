@@ -12,7 +12,7 @@ export function CountUp({value, suffix = ""}: {value: number, suffix?: string}) 
 
   useGSAP(
     () => {
-      if(window.matchMedia("prefer-reduced-motion: reduce").matches) return;
+      if(window.matchMedia("prefers-reduced-motion: reduce").matches) return;
 
       const el = ref.current;
       if(!el) return;

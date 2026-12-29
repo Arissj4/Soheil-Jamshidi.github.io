@@ -10,7 +10,7 @@ gsap.registerPlugin(ScrollTrigger);
 export function SmoothScroll({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     // Skip smoth scrolling for users who asked for less motions
-    if (window.matchMedia("(prefer-reduced-motion: reduce)").matches) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     const lenis = new Lenis();
     lenis.on("scroll", ScrollTrigger.update);
