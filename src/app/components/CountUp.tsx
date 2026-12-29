@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
@@ -7,32 +7,38 @@ import { useRef } from "react";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
-export function CountUp({value, suffix = ""}: {value: number, suffix?: string}) {
+export function CountUp({
+  value,
+  suffix = "",
+}: {
+  value: number;
+  suffix?: string;
+}) {
   const ref = useRef<HTMLSpanElement>(null);
 
   useGSAP(
     () => {
-      if(window.matchMedia("prefers-reduced-motion: reduce").matches) return;
+      if (window.matchMedia("prefers-reduced-motion: reduce").matches) return;
 
       const el = ref.current;
-      if(!el) return;
+      if (!el) return;
 
-      const counter = {n: 0};
+      const counter = { n: 0 };
       el.textContent = `0${suffix}`;
 
       gsap.to(counter, {
         n: value,
         duration: 2,
         ease: "power2.out",
-        snap: {n: 1},
+        snap: { n: 1 },
         onUpdate: () => {
-          el.textContent = `${counter.n}${suffix}`
+          el.textContent = `${counter.n}${suffix}`;
         },
-        scrollTrigger: {trigger: el, start: "top 100%", once: true},
+        scrollTrigger: { trigger: el, start: "top 100%", once: true },
       });
     },
-    {scope: ref},
+    { scope: ref },
   );
 
-  return <span ref={ref}>{`${value}${suffix}`}</span>
+  return <span ref={ref}>{`${value}${suffix}`}</span>;
 }

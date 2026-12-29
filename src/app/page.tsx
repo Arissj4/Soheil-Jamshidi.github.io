@@ -233,7 +233,11 @@ export default function Home() {
         <section className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-5">
           <SimpleCard header={90} suffix="+" text="UI components built" />
           <SimpleCard header={180} suffix="+" text="APIs integrated" />
-          <SimpleCard header={5} suffix="+" text="WebSocket-based real-time features" /> 
+          <SimpleCard
+            header={5}
+            suffix="+"
+            text="WebSocket-based real-time features"
+          />
         </section>
 
         <section id="projects" className="flex flex-col gap-8">
