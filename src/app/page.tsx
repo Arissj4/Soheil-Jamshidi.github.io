@@ -6,6 +6,7 @@ import { ProjectButton } from "./components/ProjectsButton";
 import SimpleCard from "./components/SimpleCard";
 import StackComponent from "./components/StackComponent";
 import { StaggerReveal } from "./components/StaggerReveal";
+import { Timeline } from "./components/Timeline";
 import { Experience } from "./types/Experience";
 import { Project } from "./types/Project";
 import { Stack } from "./types/Stack";
@@ -257,14 +258,22 @@ export default function Home() {
 
         <section id="experience" className="flex flex-col gap-8">
           <h2 className="m-0 font-heading font-bold text-[40px]">Experience</h2>
-          <div className="flex flex-col gap-10 border-l-2 pl-8 border-[#7cf5c8]">
+          <Timeline>
             {expriences.map((experience) => (
               <ExperienceComponent
                 experience={experience}
                 key={experience.role}
               />
             ))}
-          </div>
+          </Timeline>
+          {/* <div className="flex flex-col gap-10 border-l-2 pl-8 border-[#7cf5c8]">
+            {expriences.map((experience) => (
+              <ExperienceComponent
+                experience={experience}
+                key={experience.role}
+              />
+            ))}
+          </div> */}
         </section>
 
         <section id="stack" className="flex flex-col gap-8">
