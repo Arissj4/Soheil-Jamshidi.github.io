@@ -10,9 +10,10 @@ export function DownloadCVButton() {
     border: "1px solid #3a444d",
   };
 
-  const handleClick = () => {
-    console.log("Download CV");
-  };
-
-  return <CostumeButton button={donwloadCVButton} action={handleClick} />;
+  return (
+    <CostumeButton
+      button={donwloadCVButton}
+      action={"CV-Soheil-Jamshidi.pdf"}
+    />
+  );
 }

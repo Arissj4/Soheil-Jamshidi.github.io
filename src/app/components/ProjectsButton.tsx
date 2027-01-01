@@ -1,7 +1,7 @@
 "use client";
 
 import { ButtonType } from "../types/Button";
-import CostumeButton from "./CostumeButton";
+import CostumeLink from "./CostumeLink";
 
 export function ProjectButton() {
   const projectButton: ButtonType = {
@@ -10,9 +10,5 @@ export function ProjectButton() {
     bg_color: "#7cf5c8",
   };
 
-  const handleClick = () => {
-    console.log("Showing Projects");
-  };
-
-  return <CostumeButton button={projectButton} action={handleClick} />;
+  return <CostumeLink button={projectButton} link={"#projects"} />;
 }
