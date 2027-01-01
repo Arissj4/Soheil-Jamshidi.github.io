@@ -55,7 +55,7 @@ export default function ProjectCard({ project }: { project: Project }) {
         </div>
       </dialog>
 
-      <article className="relative flex flex-1 flex-col w-87.5 min-w-87.5 border rounded-md border-[#232a31] hover:border-[#7cf5c981] group">
+      <article className="relative flex flex-1 flex-col w-87.5 min-w-87.5 max-w-87.5 border rounded-md border-[#232a31] hover:border-[#7cf5c981] group">
         <div className="flex items-center justify-center h-45 bg-[#1b2128] text-[#a1aab3] text-[13px] tracking-[2px]">
           {project.image ? (
             <Image
