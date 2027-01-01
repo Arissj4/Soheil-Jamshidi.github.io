@@ -244,7 +244,7 @@ export default function Home() {
         <section id="projects" className="flex flex-col gap-8">
           <h2 className="font-heading font-bold text-[40px] m-0">Projects</h2>
 
-          <StaggerReveal classname="flex gap-5 overflow-scroll scrollbar-none">
+          <StaggerReveal classname="flex gap-5 overflow-scroll scrollbar-none flex-wrap">
             {projects.map((project) => (
               <ProjectCard project={project} key={project.title} />
             ))}
